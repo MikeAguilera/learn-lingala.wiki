@@ -45,7 +45,7 @@ Prerequisites for the tool before installing the tool. Ex: If you want to use cu
      </tr>
       <tr>
           
-          <td>Name
+          <td>Name [tools]
           </td>
           <td>Description
           </td>
