@@ -34,12 +34,12 @@ Prerequisites for the tool before installing the tool. Ex: If you want to use cu
 <table>
         <thead>
             <tr>
-                <th>Name</th>
-                <th>Aliases</th>
-                <th>Administrator</th>
+                <th width="10%">Name</th>
+                <th width="10%">Aliases</th>
+                <th width="10%">Administrator</th>
                 <th width="50%">Summary</th>
-                <th>Categories</th>
-                <th>Evaluation</th>
+                <th width="10%">Categories</th>
+                <th width="10%">Evaluation</th>
             </tr>
         </thead>
         <tfoot>
