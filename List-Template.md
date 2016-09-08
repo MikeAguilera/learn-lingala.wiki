@@ -74,7 +74,7 @@ Prerequisites for the tool before installing the tool. Ex: If you want to use cu
           </td>
           <td data-filter="SQL Data Modeler">SQL Data Modeler
           </td>
-          <td data-filter="David Sanabria">D. Sanabria 
+          <td data-filter="Michael Aguilera">M. Aguilera 
           </td>
           <td>Oracle SQL Developer Data Modeler is a free graphical tool that enhances productivity and 
               simplifies data modeling tasks. 
