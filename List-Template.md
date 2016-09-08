@@ -32,12 +32,12 @@ Prerequisites for the tool before installing the tool. Ex: If you want to use cu
 ## [Security](https://github.com/MikeAguilera/learn-lingala/wiki/Template)
 
 <table border="1" width="100%">
-        <col style="width:10%">
-        <col style="width:10%">
-        <col style="width:10%">
-        <col style="width:50%">
-        <col style="width:10%">
-        <col style="width:10%">
+        <col width="10%">
+        <col width="10%">
+        <col width="10%">
+        <col width="50%">
+        <col width="10%">
+        <col width="10%">
         <thead>
             <tr>
                 <th>Name</th>
