@@ -29,7 +29,7 @@ Prerequisites for the tool before installing the tool. Ex: If you want to use cu
 * do we need to monitor this tool ?
 * provide steps to troubleshoot the tool when required
 
-## [Security][template]
+## Security
 
 <table>
      <tr>
@@ -45,7 +45,7 @@ Prerequisites for the tool before installing the tool. Ex: If you want to use cu
      </tr>
       <tr>
           
-          <td>Name [tools]
+          <td>Name
           </td>
           <td>Description
           </td>
