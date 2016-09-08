@@ -54,32 +54,32 @@ Prerequisites for the tool before installing the tool. Ex: If you want to use cu
         </tfoot>
   <tbody>
      <tr>
-          <td data-filter="Erwin Data Modeler">Erwin Data Modeler
+          <td>Erwin Data Modeler
           </td>
-          <td data-filter="Erwin">Erwin
+          <td>Erwin
           </td>
-          <td data-filter="David Sanabria">D. Sanabria 
+          <td>D. Sanabria 
           </td>
           <td>ERwin Data Modeler (ERwin) is a software tool for data modeling of custom developed information 
               systems, including databases of transactional  
               systems and data marts.
           </td>
-          <td data-filter="Data Models">Data Models
+          <td>Data Models
           </td>
           <td>2016
           </td>
      </tr>
       <tr>
-          <td data-filter="Oracle SQL Data Modeler">Oracle SQL Data Modeler
+          <td>Oracle SQL Data Modeler
           </td>
-          <td data-filter="SQL Data Modeler">SQL Data Modeler
+          <td>SQL Data Modeler
           </td>
-          <td data-filter="Michael Aguilera">M. Aguilera 
+          <td>M. Aguilera 
           </td>
           <td>Oracle SQL Developer Data Modeler is a free graphical tool that enhances productivity and 
               simplifies data modeling tasks. 
           </td> 
-           <td data-filter="Data Models">Data Models
+           <td>Data Models
           </td>
           <td>2016
           </td>
