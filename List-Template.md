@@ -31,15 +31,21 @@ Prerequisites for the tool before installing the tool. Ex: If you want to use cu
 
 ## [Security](https://github.com/MikeAguilera/learn-lingala/wiki/Template)
 
-<table id="tools" class="display" cellspacing="0" width="100%">
+<table border="1" width="100%">
+        <col style="width:10%">
+        <col style="width:10%">
+        <col style="width:10%">
+        <col style="width:50%">
+        <col style="width:10%">
+        <col style="width:10%">
         <thead>
             <tr>
-                <th width="10%">Name</th>
-                <th width="10%">Aliases</th>
-                <th width="10%">Administrator</th>
-                <th width="50%">Summary</th>
-                <th width="10%">Categories</th>
-                <th width="10%">Evaluation</th>
+                <th>Name</th>
+                <th>Aliases</th>
+                <th>Administrator</th>
+                <th>Summary</th>
+                <th>Categories</th>
+                <th>Evaluation</th>
             </tr>
         </thead>
         <tfoot>
