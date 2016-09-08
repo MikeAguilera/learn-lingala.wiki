@@ -60,11 +60,13 @@ Prerequisites for the tool before installing the tool. Ex: If you want to use cu
           </td>
           <td data-search="David Sanabria">D. Sanabria 
           </td>
+          <td>ERwin Data Modeler (ERwin) is a software tool for data modeling of custom developed information 
+              systems, including databases of transactional  
+              systems and data marts.
+          </td>
           <td data-search="Data Models">Data Models
           </td>
-          <td>ERwin Data Modeler (ERwin) is a software tool for data modeling (data requirements analysis,                 
-              database design etc.) of custom developed information systems, including databases of transactional  
-              systems and data marts.
+          <td>2016
           </td>
      </tr>
       <tr>
@@ -74,16 +76,14 @@ Prerequisites for the tool before installing the tool. Ex: If you want to use cu
           </td>
           <td data-search="David Sanabria">D. Sanabria 
           </td>
-          <td data-search="Data Models">Data Models
-          </td>
           <td>Oracle SQL Developer Data Modeler is a free graphical tool that enhances productivity and 
-              simplifies data modeling tasks. Using Oracle SQL Developer Data Modeler users can create, browse            
-              and edit, logical, relational, physical, multi-dimensional, and data type models. The Data Modeler 
-              provides forward and reverse engineering capabilities and supports collaborative development 
-             through integrated source code control. The Data Modeler can be used in both traditional and in 
-             Cloud environments.
+              simplifies data modeling tasks. 
+          </td> 
+           <td data-search="Data Models">Data Models
           </td>
-     </tr>
+          <td>2016
+          </td>
+          </tr>
 
 </tbody>
 </table>
