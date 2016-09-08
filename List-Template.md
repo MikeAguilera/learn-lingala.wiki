@@ -45,7 +45,7 @@ Prerequisites for the tool before installing the tool. Ex: If you want to use cu
      </tr>
       <tr>
           
-          <td>[Template](https://github.com/MikeAguilera/learn-lingala/wiki/Template)
+          <td>[Template](/Template)
           </td>
           <td>Description
           </td>
