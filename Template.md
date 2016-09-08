@@ -1,4 +1,4 @@
-# Name of the Tool (Home) <a id="home" name="home">
+# Name of the Tool (template) <a id="template" name="template">
 
 ## Description
 
