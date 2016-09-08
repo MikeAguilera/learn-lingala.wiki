@@ -37,7 +37,7 @@ Prerequisites for the tool before installing the tool. Ex: If you want to use cu
                 <th>Name</th>
                 <th>Aliases</th>
                 <th>Administrator</th>
-                <th width="35%">Summary</th>
+                <th width="50%">Summary</th>
                 <th>Categories</th>
                 <th>Evaluation</th>
             </tr>
